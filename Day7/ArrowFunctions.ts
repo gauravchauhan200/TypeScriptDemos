@@ -23,13 +23,13 @@
 */
 
     //Example1: Arrow Function with No parameters and No Return Type 
-/*
+
     let greet=():void=>
     {
      console.log("hello Typescript")   
     }
     greet();
-*/
+
 
 //Example 2: Arrow function with parameter and return type
 /*
